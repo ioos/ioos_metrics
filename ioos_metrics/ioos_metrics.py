@@ -376,6 +376,10 @@ def atn_deployments():
             break
     return atn
 
+def atn_nodes():
+    """Count the number of ATN Nodes. Hardcoded for now"""
+    nodes = 7
+    return nodes
 
 @functools.lru_cache(maxsize=128)
 def ott_projects():
