@@ -377,7 +377,10 @@ def atn_deployments():
     return atn
 
 def atn_nodes():
-    """Count the number of ATN Nodes. Hardcoded for now"""
+    """Count the number of ATN Nodes. Hardcoded for now.
+    6 acoustic nodes (FACT, ACT, GLATOS, iTAG, N-PAcT, PIRAT)
+    1 satellite telemetry & biologging nodes (ATN)
+    """
     nodes = 7
     return nodes
 
